@@ -22,7 +22,7 @@
     rb = rebase
     rbi = rebase --autosquash -i
     pt = push --follow-tags
-    pm = push -o merge_request.create -o merge_request.target=master -o merge_request.merge_when_pipeline_succeeds -o merge_request.remove_source_branch -o ci.skip
+    pm = push -o merge_request.create -o merge_request.target=master -o merge_request.merge_when_pipeline_succeeds -o merge_request.remove_source_branch 
     as = annex sync
     asc = annex sync --content
     ap = annex push
