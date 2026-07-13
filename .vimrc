@@ -54,6 +54,7 @@ set laststatus=2 " Always display status line
 set cursorline
 set hlsearch
 set encoding=UTF-8
+set shortmess-=S " show number of matches for search
 filetype plugin on
 syntax on
 
